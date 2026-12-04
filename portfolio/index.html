@@ -3,80 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>최성훈 | 보가드팩토리 포트폴리오</title>
-<meta name="description" content="보가드팩토리 최성훈의 포트폴리오 — 독립 출판 전자책 상점 wellbuddy.shop, 급여 관리 SaaS WorkBuddy, 회계 ERP WellBuddyAI, 1인 가구 앱 자취생존, 외주 웹·자동화 작업.">
+<title>최성훈 | 보가드팩토리 포트폴리오 — 전자책·급여 SaaS·회계 ERP·1인 가구 앱</title>
+<meta name="description" content="보가드팩토리 최성훈의 개인 포트폴리오. 독립 출판 전자책 상점 wellbuddy.shop, 급여 관리 SaaS WorkBuddy, 회계 ERP WellBuddyAI, 1인 가구 앱 자취생존, 카페 사진 지도 외주, 업무 자동화 도구를 기획·개발·운영합니다.">
+<meta name="keywords" content="포트폴리오, 최성훈, 보가드팩토리, GitHub Pages, Next.js, NestJS, Go, 전자책, wellbuddy, WorkBuddy, 자취생존">
+<meta name="author" content="최성훈">
+<link rel="canonical" href="https://chsh2657-a11y.github.io/jachwi-survival-site/portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="최성훈 | 보가드팩토리 포트폴리오">
+<meta property="og:description" content="전자책 상점 wellbuddy.shop, 급여 SaaS WorkBuddy, 회계 ERP WellBuddyAI, 1인 가구 앱 자취생존 — 기획부터 배포·운영까지 1인이 맡습니다.">
+<meta property="og:url" content="https://chsh2657-a11y.github.io/jachwi-survival-site/portfolio/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
 <style>
   :root{
-    --bg:#0e1116; --card:#161b22; --line:#232a34; --txt:#e6edf3; --sub:#9aa4b2; --accent:#4f9dff; --accent-soft:rgba(79,157,255,.12);
+    --bg:#0e1116; --card:#161b22; --line:#232a34; --txt:#e6edf3; --sub:#9aa4b2;
+    --accent:#4f9dff; --accent-soft:rgba(79,157,255,.12); --ok:#7fd1a0; --ok-soft:rgba(127,209,160,.12);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#06101f;padding:10px 16px;border-radius:0 0 8px 0;font-weight:700;z-index:100}
+  .skip:focus{left:0}
 
-  .topbar{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+  .topbar{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
   .brand{font-weight:700;letter-spacing:.02em;font-size:.95rem;color:var(--txt)}
   .brand span{color:var(--accent)}
-  nav.top{display:flex;gap:18px;font-size:.85rem;color:var(--sub)}
+  nav.top{display:flex;gap:18px;font-size:.86rem}
   nav.top a{color:var(--sub)}
   nav.top a:hover{color:var(--txt);text-decoration:none}
 
-  header.hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
-  .eyebrow{color:var(--accent);font-weight:600;letter-spacing:.1em;font-size:.76rem;text-transform:uppercase}
-  h1{font-size:2.5rem;margin:.35em 0 .25em;letter-spacing:-.02em;line-height:1.2}
-  .lead{color:var(--sub);font-size:1.05rem;max-width:640px;margin:0}
+  header.hero{padding:72px 0 52px;border-bottom:1px solid var(--line)}
+  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:.74rem;text-transform:uppercase}
+  h1{font-size:2.6rem;margin:.3em 0 .2em;letter-spacing:-.025em;line-height:1.15}
+  .role{color:var(--txt);font-size:1.02rem;font-weight:600;margin:0 0 10px}
+  .lead{color:var(--sub);font-size:1rem;max-width:660px;margin:0}
   .lead strong{color:var(--txt);font-weight:600}
-  .tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
-  .tag{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.8rem;color:var(--sub)}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .cta a{padding:10px 16px;border-radius:10px;font-size:.9rem;border:1px solid var(--line);color:var(--txt);background:var(--card)}
+  .cta a.primary{background:var(--accent);border-color:var(--accent);color:#06101f;font-weight:700}
+  .cta a:hover{text-decoration:none;border-color:#3c4a5e}
+  .tags{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+  .tag{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.78rem;color:var(--sub)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
   .stat{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
-  .stat b{display:block;font-size:1.5rem;letter-spacing:-.02em}
-  .stat small{color:var(--sub);font-size:.8rem}
+  .stat b{display:block;font-size:1.5rem;letter-spacing:-.02em;line-height:1.2}
+  .stat small{color:var(--sub);font-size:.78rem}
 
   section{padding:52px 0;border-bottom:1px solid var(--line)}
-  .num{color:var(--accent);font-size:.76rem;font-weight:700;letter-spacing:.12em}
-  h2{font-size:1.2rem;margin:4px 0 6px;letter-spacing:-.01em}
+  .num{color:var(--accent);font-size:.74rem;font-weight:700;letter-spacing:.14em}
+  h2{font-size:1.25rem;margin:4px 0 6px;letter-spacing:-.01em}
   .desc{color:var(--sub);margin:0 0 24px;font-size:.94rem}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(262px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color .15s,transform .15s}
-  .card:hover{border-color:#31405a;transform:translateY(-2px)}
-  .card .state{font-size:.72rem;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);border-radius:6px;padding:2px 8px;display:inline-block;margin-bottom:10px}
-  .card .state.done{color:#7fd1a0;border-color:rgba(127,209,160,.22);background:rgba(127,209,160,.12)}
-  .card h3{margin:0 0 6px;font-size:1rem}
-  .card p{margin:0 0 12px;color:var(--sub);font-size:.9rem}
-  .card .go{font-size:.84rem;color:var(--accent)}
-  .meta{font-size:.76rem;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+  .card:hover{border-color:#33415a}
+  .state{font-size:.71rem;font-weight:600;color:var(--accent);border:1px solid var(--accent-soft);background:var(--accent-soft);border-radius:6px;padding:2px 8px;display:inline-block;margin-bottom:10px;align-self:flex-start}
+  .state.done{color:var(--ok);border-color:var(--ok-soft);background:var(--ok-soft)}
+  .card h3{margin:0 0 4px;font-size:1.02rem}
+  .card .kind{color:var(--sub);font-size:.78rem;margin:0 0 10px}
+  .card p{margin:0 0 10px;color:var(--sub);font-size:.9rem}
+  .facts{list-style:none;margin:0 0 12px;padding:0;font-size:.86rem}
+  .facts li{display:flex;gap:8px;padding:3px 0;color:var(--sub)}
+  .facts b{flex:0 0 44px;color:var(--txt);font-weight:600}
+  .go{margin-top:auto;font-size:.85rem;color:var(--accent)}
+  .meta{font-size:.75rem;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
   .meta span{border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+
+  table.stack{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:6px}
+  table.stack th,table.stack td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.stack th{color:var(--sub);font-weight:600;font-size:.78rem;letter-spacing:.04em}
+  table.stack td:first-child{color:var(--txt);font-weight:600;white-space:nowrap}
+  table.stack td{color:var(--sub)}
+
   ul.plain{margin:0;padding-left:1.1em;color:var(--sub)}
-  ul.plain li{margin:.4em 0}
+  ul.plain li{margin:.42em 0}
   ul.plain strong{color:var(--txt);font-weight:600}
-  .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:18px}
+
+  .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:18px}
   .book{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--card);font-size:.86rem}
   .book b{display:block;font-weight:600;color:var(--txt)}
   .book small{color:var(--sub)}
+
   .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-  .links a{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.86rem;color:var(--txt);background:var(--card)}
-  .links a span{color:var(--sub);display:block;font-size:.76rem}
-  .links a:hover{border-color:#31405a;text-decoration:none}
-  footer{padding:44px 0 72px;color:var(--sub);font-size:.86rem}
-  footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
-  @media (max-width:600px){
+  .links a{border:1px solid var(--line);border-radius:10px;padding:11px 15px;font-size:.88rem;color:var(--txt);background:var(--card)}
+  .links a span{color:var(--sub);display:block;font-size:.75rem}
+  .links a:hover{border-color:#33415a;text-decoration:none}
+
+  footer{padding:40px 0 72px;color:var(--sub);font-size:.85rem}
+  footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+  @media (max-width:640px){
     h1{font-size:2rem}
     nav.top{display:none}
     .stats{grid-template-columns:1fr 1fr}
+    section{padding:44px 0}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    html{scroll-behavior:smooth}
   }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
+
 <div class="topbar">
   <div class="wrap">
     <div class="brand">보가드팩토리<span>.</span></div>
-    <nav class="top">
+    <nav class="top" aria-label="주요 섹션">
       <a href="#about">소개</a>
       <a href="#work">프로젝트</a>
+      <a href="#stack">기술</a>
       <a href="#book">전자책</a>
       <a href="#how">일하는 방식</a>
       <a href="#contact">연락</a>
@@ -84,12 +123,19 @@
   </div>
 </div>
 
+<main id="main">
 <div class="wrap">
   <header class="hero">
-    <div class="eyebrow">Portfolio · 2026 · Bogard Factory Studio</div>
+    <p class="eyebrow">Portfolio · 2026 · Bogard Factory Studio</p>
     <h1>최성훈</h1>
+    <p class="role">보가드팩토리 — 혼자 만들고 끝까지 운영하는 1인 개발자 · 출판자</p>
     <p class="lead"><strong>보가드팩토리</strong>는 한 사람이 기획·집필·개발·운영까지 맡는 1인 사업체입니다. 독립 출판으로 전자책 7권을 PDF로 팔고, 급여·회계 도구와 1인 가구 앱을 직접 만들어 운영합니다. AI는 초안과 반복 작업을 맡고, 판단과 검수는 직접 합니다.</p>
-    <div class="tags">
+    <div class="cta">
+      <a class="primary" href="#work">프로젝트 보기</a>
+      <a href="https://wellbuddy.shop/" target="_blank" rel="noopener">전자책 상점 wellbuddy.shop</a>
+      <a href="https://github.com/chsh2657-a11y" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="tags" aria-label="기술 스택">
       <span class="tag">Go</span><span class="tag">NestJS</span><span class="tag">Next.js</span>
       <span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Drizzle</span>
       <span class="tag">Android</span><span class="tag">Node.js</span><span class="tag">Python</span>
@@ -118,51 +164,105 @@
   <section id="work">
     <div class="num">02</div>
     <h2>프로젝트</h2>
-    <p class="desc">기획 · 설계 · 개발 · 운영을 맡은 제품입니다. 카드를 누르면 실제 사이트로 이동합니다.</p>
+    <p class="desc">각 프로젝트의 목표·맡은 역할·결과를 함께 적었습니다. 카드를 누르면 실제 사이트로 이동합니다.</p>
     <div class="grid">
-      <div class="card">
+      <article class="card">
         <span class="state done">운영 중</span>
         <h3>wellbuddy.shop · 전자책 상점</h3>
-        <p>직접 쓴 전자책 7권을 PDF로 파는 독립 출판 사이트. 결제하면(PG 이니시스) 확인 즉시 등록한 이메일로 파일이 전달되고, 독자 후기·블로그·외주 문의·포트폴리오까지 한 사이트에서 운영합니다. 서버와 결제, 파일 전달을 외부 서비스 없이 직접 만들어 구매자 정보가 밖으로 나가지 않게 했습니다.</p>
+        <p class="kind">독립 출판 · 커머스 (1인 운영)</p>
+        <p>직접 쓴 전자책 7권을 PDF로 파는 사이트. 결제(이니시스)가 끝나면 등록한 이메일로 파일이 바로 전달되고, 독자 후기·블로그·외주 문의·포트폴리오까지 한 사이트에서 운영합니다.</p>
+        <ul class="facts">
+          <li><b>목표</b>출판사 없이 책을 팔고 전달까지 자동화</li>
+          <li><b>역할</b>기획·집필·표지·개발·운영 전부</li>
+          <li><b>결과</b>전자책 7권 판매, 결제→PDF 자동 전달</li>
+        </ul>
         <a class="go" href="https://wellbuddy.shop/" target="_blank" rel="noopener">wellbuddy.shop →</a>
-        <div class="meta"><span>Next.js</span><span>Node.js</span><span>이니시스 결제</span><span>PDF 자동 전달</span><span>1인 운영</span></div>
-      </div>
-      <div class="card">
+        <div class="meta"><span>Next.js</span><span>Node.js</span><span>이니시스 결제</span><span>PDF 자동 전달</span></div>
+      </article>
+      <article class="card">
         <span class="state">개발 중</span>
         <h3>WorkBuddy · 급여 관리 SaaS</h3>
+        <p class="kind">B2B SaaS · 급여/노무</p>
         <p>소규모 사업장용 급여관리 서비스. 2026 간이세액표·4대보험 계산, 급여명세서 PDF 발급과 메일 발송, 은행 대량이체, 정기결제 연동.</p>
-        <div class="meta"><span>Go</span><span>단일 실행파일 배포</span><span>회사별 키 분리</span></div>
-      </div>
-      <div class="card">
+        <ul class="facts">
+          <li><b>목표</b>사장님 혼자서도 급여 마감이 끝나게</li>
+          <li><b>역할</b>요구 정리·설계·백엔드·화면·배포</li>
+          <li><b>결과</b>단일 실행파일로 배포 가능한 구조 완성</li>
+        </ul>
+        <div class="meta"><span>Go</span><span>단일 실행파일</span><span>회사별 키 분리</span></div>
+      </article>
+      <article class="card">
         <span class="state">개발 중</span>
         <h3>WellBuddyAI · 회계 ERP</h3>
+        <p class="kind">B2B SaaS · 회계/재고</p>
         <p>이카운트 대체를 목표로 한 회계 ERP. 전표·거래처·재고·세금계산서 흐름을 모노레포로 구현.</p>
+        <ul class="facts">
+          <li><b>목표</b>중소 사업장용 회계 흐름을 한곳에</li>
+          <li><b>역할</b>데이터 모델·API·관리 화면 개발</li>
+          <li><b>결과</b>전표~재고 흐름을 모노레포로 통합</li>
+        </ul>
         <div class="meta"><span>NestJS</span><span>Next.js</span><span>Drizzle</span><span>PostgreSQL</span></div>
-      </div>
-      <div class="card">
+      </article>
+      <article class="card">
         <span class="state done">랜딩 공개</span>
         <h3>자취생존 · 1인 가구 앱</h3>
+        <p class="kind">모바일 앱 · 생활비서</p>
         <p>1인 가구의 지출 관리, 냉장고 유통기한, 주휴수당 계산을 한 흐름으로 묶은 앱. 랜딩을 GitHub Pages로 공개했고 Android 앱을 개발 중입니다.</p>
+        <ul class="facts">
+          <li><b>목표</b>혼자 사는 사람의 반복 확인을 줄이기</li>
+          <li><b>역할</b>기획·랜딩·Android 개발</li>
+          <li><b>결과</b>GitHub Pages 랜딩 공개, 앱 개발 진행</li>
+        </ul>
         <a class="go" href="https://chsh2657-a11y.github.io/jachwi-survival-site/" target="_blank" rel="noopener">랜딩 보기 →</a>
-        <div class="meta"><span>Android</span><span>GitHub Pages</span><span>생활비서</span></div>
-      </div>
-      <div class="card">
+        <div class="meta"><span>Android</span><span>GitHub Pages</span></div>
+      </article>
+      <article class="card">
         <span class="state">외주</span>
         <h3>카페 사진 지도 웹</h3>
+        <p class="kind">외주 웹 서비스</p>
         <p>지역 카페 사진과 위치를 지도에 시각화하는 웹 서비스. 위시켓 외주 프로젝트(500만 원·30일)로 기획서와 지원서를 제출했습니다.</p>
+        <ul class="facts">
+          <li><b>목표</b>사진으로 카페를 고르는 지도</li>
+          <li><b>역할</b>기획·화면 설계·견적·제안</li>
+          <li><b>결과</b>위시켓 프로젝트 지원서 제출</li>
+        </ul>
         <div class="meta"><span>지도 API</span><span>반응형</span><span>외주</span></div>
-      </div>
-      <div class="card">
+      </article>
+      <article class="card">
         <span class="state done">운영 중</span>
         <h3>업무 자동화 도구</h3>
-        <p>매출 정리 엑셀 자동화, 애터미 판매 자동화, 도면 제작 자동화 등 반복 업무를 줄이는 도구를 만들어 운영합니다.</p>
-        <div class="meta"><span>Python</span><span>Excel</span><span>Node.js</span><span>자동화</span></div>
-      </div>
+        <p class="kind">자동화 · 내부 도구</p>
+        <p>매출 정리 엑셀 자동화, 판매 자동화, 도면 제작 자동화 등 반복 업무를 줄이는 도구를 만들어 운영합니다.</p>
+        <ul class="facts">
+          <li><b>목표</b>사람이 반복하던 정리 작업을 없애기</li>
+          <li><b>역할</b>업무 분석·스크립트 개발·운영</li>
+          <li><b>결과</b>매출 정리·도면 제작 자동화 운영</li>
+        </ul>
+        <div class="meta"><span>Python</span><span>Excel</span><span>Node.js</span></div>
+      </article>
     </div>
   </section>
 
-  <section id="book">
+  <section id="stack">
     <div class="num">03</div>
+    <h2>기술과 역할</h2>
+    <p class="desc">프로젝트마다 어떤 기술을 어디에 썼는지 정리했습니다.</p>
+    <table class="stack">
+      <thead>
+        <tr><th scope="col">프로젝트</th><th scope="col">사용 기술</th><th scope="col">맡은 일</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>wellbuddy.shop</td><td>Next.js, Node.js, 이니시스 PG, PDF 생성·메일 발송</td><td>전자책 집필·디자인, 사이트 개발, 결제·전달 운영</td></tr>
+        <tr><td>WorkBuddy</td><td>Go, 간이세액표·4대보험 계산, PDF 명세서, 은행 대량이체</td><td>기획, 백엔드, 배포 구조 설계</td></tr>
+        <tr><td>WellBuddyAI</td><td>NestJS, Next.js, Drizzle ORM, PostgreSQL</td><td>데이터 모델, API, 관리 화면</td></tr>
+        <tr><td>자취생존</td><td>Android, GitHub Pages, 반응형 랜딩</td><td>기획, 랜딩 제작, 앱 개발</td></tr>
+        <tr><td>업무 자동화</td><td>Python, Excel 자동화, Node.js 스크립트</td><td>업무 분석, 도구 개발, 운영</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="book">
+    <div class="num">04</div>
     <h2>전자책</h2>
     <p class="desc">출판사의 기획 없이 혼자 쓴 책입니다. 팔리는 주제가 아니라 필요한 주제를 씁니다.</p>
     <div class="books">
@@ -177,7 +277,7 @@
   </section>
 
   <section id="how">
-    <div class="num">04</div>
+    <div class="num">05</div>
     <h2>일하는 방식</h2>
     <p class="desc">혼자 만들기 때문에 더 분명하게 정하는 것들.</p>
     <ul class="plain">
@@ -189,7 +289,7 @@
   </section>
 
   <section id="contact">
-    <div class="num">05</div>
+    <div class="num">06</div>
     <h2>연락</h2>
     <p class="desc">외주·협업 문의는 메일로 주시면 영업일 기준 1일 안에 답변드립니다.</p>
     <div class="links">
@@ -209,5 +309,6 @@
     <div>최근 업데이트 2026-12-04 · GitHub Pages로 직접 배포·운영</div>
   </footer>
 </div>
+</main>
 </body>
 </html>
