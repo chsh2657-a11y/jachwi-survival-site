@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Allow: /portfolio/
 
 Sitemap: https://chsh2657-a11y.github.io/jachwi-survival-site/portfolio/sitemap.xml
