@@ -87,10 +87,14 @@ button{cursor:pointer}
 .header-shop:hover{transform:translateY(-1px)}
 @media (max-width:900px){ .header-shop{display:none} .nav a{padding:8px 10px; font-size:13.5px} }
 @media (max-width:640px){
-  .header-inner{height:58px; gap:10px}
+  .header-inner{height:auto; flex-wrap:wrap; padding-top:10px; padding-bottom:9px; row-gap:8px}
+  .nav{order:3; width:100%; margin-left:0}
   .brand span small{display:none}
-  .brand .brand-title{font-size:15px}
-  html{scroll-padding-top:74px}
+  .nav a{padding:6px 11px; font-size:13px}
+  html{scroll-padding-top:112px}
+  .hero{padding:26px 0 12px}
+  .hero-grid{grid-template-columns:1fr; gap:22px}
+  .hero p.lead{max-width:none}
 }
 
 /* ---------- hero ---------- */
@@ -129,7 +133,7 @@ h1 .hl{
 .btn-ghost:hover{border-color:#33445c; background:var(--surface-2)}
 .btn-amber{background:linear-gradient(135deg,#ffe19a,#ffc94d); color:#241a00}
 .hero-visual{position:relative; border-radius:20px; overflow:hidden; border:1px solid var(--line); box-shadow:var(--shadow)}
-.hero-visual img{width:100%; aspect-ratio:1200/630; object-fit:cover}
+.hero-visual img{width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover}
 .hero-stats{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px}
 .stat{
   background:var(--surface); border:1px solid var(--line-soft); border-radius:12px;
