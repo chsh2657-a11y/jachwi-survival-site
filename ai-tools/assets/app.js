@@ -508,11 +508,11 @@
     var last = { mail: '', sms: '' };
 
     function build() {
-      var client = (el.client.value || '').trim() || '[거래처명]';
+      var client = (el.client.value || '').trim() || '거래처명';
       var amount = won(num(el.amount.value));
       var days = Math.max(0, Math.round(num(el.days.value)));
-      var item = (el.item.value || '').trim() || '납품·용역 대금';
-      var sender = (el.sender.value || '').trim() || '[보내는 사람]';
+      var item = (el.item.value || '').trim() || '납품·용역';
+      var sender = (el.sender.value || '').trim() || '보내는 사람';
       var tone = el.tone.value;
       var mail, sms, subject;
 
