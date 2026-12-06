@@ -88,10 +88,10 @@ button{cursor:pointer}
 @media (max-width:900px){ .header-shop{display:none} .nav a{padding:8px 10px; font-size:13.5px} }
 @media (max-width:640px){
   .header-inner{height:auto; flex-wrap:wrap; padding-top:10px; padding-bottom:9px; row-gap:8px}
-  .nav{order:3; width:100%; margin-left:0}
+  .nav{order:3; width:100%; margin-left:0; flex-wrap:wrap; overflow:visible; gap:2px}
   .brand span small{display:none}
-  .nav a{padding:6px 11px; font-size:13px}
-  html{scroll-padding-top:112px}
+  .nav a{padding:5px 9px; font-size:13px}
+  html{scroll-padding-top:132px}
   .hero{padding:26px 0 12px}
   .hero-grid{grid-template-columns:1fr; gap:22px}
   .hero p.lead{max-width:none}
