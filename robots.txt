@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chsh2657-a11y.github.io/jachwi-survival-site/sitemap.xml
