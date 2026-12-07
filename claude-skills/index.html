@@ -380,7 +380,9 @@
     md.push('');
     md.push('## 이 스킬이 하는 일');
     md.push('');
-    md.push(title + '을(를) 매번 같은 형식으로 처리한다. 결과를 받은 사람이 다시 묻지 않아도 되게 만드는 것이 목적이다.');
+    var lastCode = title.charCodeAt(title.length - 1) - 0xAC00;
+    var hasJong = lastCode >= 0 && lastCode < 11172 && (lastCode % 28) !== 0;
+    md.push(title + (hasJong ? '을' : '를') + ' 매번 같은 형식으로 처리한다. 결과를 받은 사람이 다시 묻지 않아도 되게 만드는 것이 목적이다.');
     md.push('');
     md.push('## 먼저 확인할 것');
     md.push('');
