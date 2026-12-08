@@ -517,3 +517,5 @@ input[type=range]{width:100%; accent-color:var(--mint)}
 .bundlebanner-price b{font-size:23px; color:var(--amber); letter-spacing:-.03em}
 .bundlebanner-price s{font-size:13px; color:#c9b58c; font-weight:600}
 .bundlebanner-price em{margin-left:auto; font-style:normal; font-size:12.5px; font-weight:800; color:var(--amber)}
+
+.rx-title{margin:4px 0 10px; font-size:16.5px; letter-spacing:-.02em}

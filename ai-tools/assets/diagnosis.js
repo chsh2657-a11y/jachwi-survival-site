@@ -235,6 +235,7 @@
         '</div>' +
       '</div>' +
       '<div class="wbars">' + bars + '</div>' +
+      '<h4 class="rx-title">당신에게 딱 맞는 해결책</h4>' +
       '<div class="rx">' +
         '<div class="rx-head"><span class="rx-badge">처방 1</span><h4>' + rxTop.title + '</h4></div>' +
         '<p class="rx-why">' + rxTop.why + '</p>' +
