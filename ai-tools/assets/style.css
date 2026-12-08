@@ -411,3 +411,109 @@ input[type=range]{width:100%; accent-color:var(--mint)}
   .newbook img{width:88px}
   .newbook-cta{grid-column:2; justify-self:start}
 }
+
+/* ---------- 1분 낭비 시간 진단기 ---------- */
+.waste-section{padding-top:30px}
+.waste-panel{
+  background:
+    radial-gradient(700px 260px at 8% 0%, rgba(94,240,176,.10), transparent 62%),
+    linear-gradient(180deg, var(--surface), #0c131d);
+}
+.waste-badge{
+  margin-left:auto; font-size:11.5px; font-weight:900; letter-spacing:.06em;
+  color:var(--mint); background:var(--mint-dim); border:1px solid rgba(94,240,176,.35);
+  padding:4px 10px; border-radius:999px; white-space:nowrap;
+}
+.waste-lead{font-size:14.5px; color:var(--text-2); margin:-4px 0 18px; line-height:1.65; max-width:720px}
+.waste-lead b{color:var(--mint)}
+.wq{padding:16px 0; border-top:1px solid var(--line-soft)}
+.wq:first-child{border-top:none; padding-top:4px}
+.wq-head{display:flex; gap:10px; align-items:flex-start; margin-bottom:10px}
+.wq-n{
+  flex:none; width:22px; height:22px; border-radius:7px; display:grid; place-items:center;
+  background:var(--surface-3); color:var(--mint); font-size:11.5px; font-weight:900; margin-top:1px;
+}
+.wq-head p{margin:0; font-size:14.5px; font-weight:700; line-height:1.55; letter-spacing:-.01em}
+.wq-opts{display:grid; grid-template-columns:repeat(2,1fr); gap:8px}
+@media (max-width:640px){ .wq-opts{grid-template-columns:1fr} }
+.wopt{
+  text-align:left; padding:11px 13px; border-radius:11px; border:1px solid var(--line);
+  background:var(--bg-soft); color:var(--text-2); font-size:13.2px; font-weight:600; line-height:1.45;
+  transition:border-color .15s, background .15s, color .15s;
+}
+.wopt:hover{border-color:#3a4c66; color:var(--text)}
+.wopt.on{border-color:var(--mint); background:var(--mint-dim); color:#d9fff0}
+.waste-foot{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-top:18px}
+.waste-progress{flex:1; min-width:220px}
+.waste-result{margin-top:24px; border-top:1px solid var(--line); padding-top:22px}
+.wres-head{margin-bottom:16px}
+.wres-kicker{font-size:11.5px; font-weight:900; letter-spacing:.18em; color:var(--mint-2)}
+.wres-head h3{margin:6px 0 6px; font-size:clamp(20px,2.6vw,26px); letter-spacing:-.03em; line-height:1.35}
+.wres-head h3 em{font-style:normal; font-weight:900}
+.wres-head h3 em.mint{color:var(--mint)}
+.wres-head h3 em.amber{color:var(--amber)}
+.wres-head h3 em.red{color:var(--red)}
+.wres-sub{margin:0; font-size:13px; color:var(--muted)}
+.wres-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:14px}
+@media (max-width:640px){ .wres-grid{grid-template-columns:1fr} }
+#wres-rate{
+  width:78px; padding:4px 8px; font-size:12.5px; border-radius:7px; margin:0 2px;
+  background:#0a121b; border:1px solid var(--line); color:var(--text); display:inline-block;
+}
+.wbars{display:grid; gap:7px; margin:14px 0 20px}
+.wbar{display:grid; grid-template-columns:104px 1fr 52px; gap:10px; align-items:center}
+.wbar-l{font-size:12px; color:var(--text-2); font-weight:700}
+.wbar-t{height:9px; border-radius:999px; background:var(--surface-3); overflow:hidden}
+.wbar-t i{display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,var(--mint-2),var(--mint))}
+.wbar-v{font-size:12px; color:var(--muted); text-align:right; font-variant-numeric:tabular-nums}
+.rx{background:var(--bg-soft); border:1px solid var(--line); border-radius:14px; padding:16px 18px}
+.rx-head{display:flex; align-items:center; gap:9px; margin-bottom:6px; flex-wrap:wrap}
+.rx-badge{
+  font-size:10.5px; font-weight:900; letter-spacing:.08em; color:#04160e; background:var(--mint);
+  padding:3px 8px; border-radius:999px; white-space:nowrap;
+}
+.rx-badge.ghost{background:var(--surface-3); color:var(--text-2); border:1px solid var(--line)}
+.rx-head h4{margin:0; font-size:15.5px; letter-spacing:-.02em}
+.rx-why{margin:0 0 10px; font-size:13px; color:var(--text-2); line-height:1.65}
+.rx-list{margin:0; padding:0; list-style:none; display:grid; gap:8px}
+.rx-list li{display:flex; gap:10px; align-items:flex-start; font-size:13px; line-height:1.55}
+.rx-list li b{
+  flex:none; font-family:var(--mono); font-size:11.5px; color:var(--mint); font-weight:700;
+  background:rgba(94,240,176,.08); border:1px solid rgba(94,240,176,.25); border-radius:6px; padding:2px 6px;
+}
+.rx-list li span{color:var(--text-2)}
+.wbundle{
+  margin-top:16px; border-radius:16px; padding:18px;
+  background:linear-gradient(160deg, rgba(255,209,102,.12), rgba(255,209,102,.03));
+  border:1px solid rgba(255,209,102,.35);
+}
+.wbundle-badge{font-size:10.5px; font-weight:900; letter-spacing:.08em; color:#241a00; background:var(--amber); padding:3px 9px; border-radius:999px}
+.wbundle h4{margin:10px 0 2px; font-size:15px; color:#f6e7c4; letter-spacing:-.02em}
+.wbundle-name{margin:0 0 10px; font-size:19px; font-weight:900; letter-spacing:-.03em; color:#fff; line-height:1.35}
+.wbundle-list{margin:0 0 14px; padding-left:18px; font-size:12.8px; color:#f0e3c6; line-height:1.75}
+.wbundle-list b{color:#fff}
+.wbundle-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+.wbundle-price{font-size:15px; font-weight:900; color:#fff; display:flex; align-items:baseline; gap:8px}
+.wbundle-price b{font-size:24px; color:var(--amber); letter-spacing:-.03em}
+.wbundle-price s{font-size:13px; color:#c9b58c; font-weight:600}
+.wbundle-free{display:inline-block; margin-top:12px; font-size:12.5px; font-weight:800; color:#f3e2b8; border-bottom:1px solid rgba(243,226,184,.4)}
+@media (max-width:640px){
+  .wbundle-foot .btn{width:100%}
+  .wbar{grid-template-columns:88px 1fr 46px}
+}
+
+/* 얼리버드 합본 팩 배너 */
+.bundlebanner{
+  display:flex; flex-direction:column; gap:5px; margin:0 0 16px; padding:18px;
+  border-radius:16px; border:1px solid rgba(255,209,102,.45);
+  background:linear-gradient(160deg, rgba(255,209,102,.16), rgba(255,209,102,.04));
+  transition:border-color .18s, transform .18s;
+}
+.bundlebanner:hover{border-color:rgba(255,209,102,.85); transform:translateY(-2px)}
+.bundlebanner-badge{align-self:flex-start; font-size:10.5px; font-weight:900; letter-spacing:.08em; color:#241a00; background:var(--amber); padding:3px 9px; border-radius:999px}
+.bundlebanner strong{font-size:18px; letter-spacing:-.025em; color:#fff; line-height:1.4; margin-top:4px}
+.bundlebanner-desc{font-size:12.5px; color:#f0e3c6; line-height:1.6}
+.bundlebanner-price{display:flex; align-items:baseline; gap:10px; margin-top:6px; flex-wrap:wrap}
+.bundlebanner-price b{font-size:23px; color:var(--amber); letter-spacing:-.03em}
+.bundlebanner-price s{font-size:13px; color:#c9b58c; font-weight:600}
+.bundlebanner-price em{margin-left:auto; font-style:normal; font-size:12.5px; font-weight:800; color:var(--amber)}

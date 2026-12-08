@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="saaskr-verification" content="saaskr-verify-6c3f83517dc31e417facb069">
-<title>클로드 스킬 12종 — 1인 사업자·셀러 업무 자동화 팩 | 보가드팩토리</title>
-<meta name="description" content="주간보고·견적·독촉·마진·상세페이지·리뷰답글·회의록·블로그·증빙까지. 클로드에 설치해서 쓰는 한국어 스킬 12종과 설치 없이 쓰는 프롬프트 12종. 무료 스킬 3종과 스킬 제작 도구 제공.">
+<title>클로드 스킬 12종 + AI 업무자동화 실전 키트 — 12/20 얼리버드 19,900원 | 보가드팩토리</title>
+<meta name="description" content="클로드에 설치해서 쓰는 한국어 스킬 12종. 무료 3종은 입력과 결과를 바로 확인하고 복사할 수 있습니다. 12종 전체 + 프롬프트 12종 + AI 업무자동화 실전 키트를 12/20까지 19,900원(정가 38,000원), 구매 후 7일 내 1회 비대면 세팅 AS 포함.">
 <link rel="canonical" href="https://chsh2657-a11y.github.io/jachwi-survival-site/claude-skills/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="클로드 스킬 12종 — 반복 업무를 클로드에 미리 가르쳐 두기">
-<meta property="og:description" content="주간보고·견적·독촉·마진·상세페이지·리뷰답글·회의록·블로그·증빙. 한국어 스킬 12종 + 프롬프트 12종 + 설치 가이드.">
+<meta property="og:title" content="클로드 스킬 12종 + AI 업무자동화 실전 키트 — 12/20 얼리버드 19,900원">
+<meta property="og:description" content="12종 전체 + 프롬프트 12종 + 실전 키트 12쪽을 12/20까지 19,900원(정가 38,000원). 구매 후 7일 내 1회 비대면 세팅 AS 포함. 무료 스킬 3종은 입력과 결과를 바로 확인.">
 <meta property="og:url" content="https://chsh2657-a11y.github.io/jachwi-survival-site/claude-skills/">
 <meta property="og:image" content="https://chsh2657-a11y.github.io/jachwi-survival-site/claude-skills/assets/cover.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -88,6 +88,36 @@
     transition:.25s;pointer-events:none;z-index:50}
   .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
   .brandmark{font-size:13px;color:var(--sub)}
+
+  /* 입출력 데모 */
+  .demo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 4px}
+  @media(max-width:720px){.demo{grid-template-columns:1fr}}
+  .demo-col{display:flex;flex-direction:column;min-width:0}
+  .demo-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px;font-weight:800;color:var(--sub)}
+  .demo-head .copyjs{padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--accent);font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
+  .demo-head .copyjs:hover{background:var(--accent-soft)}
+  .demo pre{margin:0;flex:1;max-height:340px;overflow:auto}
+  .demo pre.in{background:#f3f0e8;color:#3a3831;border:1px solid var(--line)}
+
+  /* 잠금 카드 */
+  .locked-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:16px 0}
+  .locked-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;border-bottom:1px solid var(--line);transition:border-color .18s,transform .18s}
+  .locked-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .locked-top{display:flex;align-items:baseline;gap:8px;padding:12px 14px 8px;flex-wrap:wrap}
+  .locked-top b{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;color:var(--ink)}
+  .locked-top span{font-size:12px;color:var(--sub)}
+  .locked-top .lk{margin-left:auto;font-size:10.5px;font-weight:800;color:var(--warn);background:#fbf1e2;border:1px solid #e4cdb6;padding:2px 7px;border-radius:20px}
+  .blur{padding:0 14px;flex:1;overflow:hidden}
+  .blur pre{background:#efece4;color:#6d6b64;border-radius:6px;filter:blur(3.4px);user-select:none;max-height:132px;overflow:hidden;font-size:12px;padding:12px}
+  .locked-cta{padding:11px 14px;font-size:12.5px;font-weight:800;color:var(--accent);border-top:1px solid var(--line);background:var(--accent-soft);margin-top:10px}
+
+  /* 합본 팩 박스 */
+  .bundle-box{border:2px solid var(--accent);border-radius:12px;padding:22px;background:linear-gradient(180deg,#f2f7f3,#fff);margin:26px 0}
+  .bundle-tag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.04em;color:#fff;background:var(--accent);padding:4px 10px;border-radius:20px}
+  .bundle-box h3{margin:12px 0 4px;font-size:20px;line-height:1.4;letter-spacing:-.02em}
+  .bundle-price{font-size:30px;font-weight:800;letter-spacing:-.02em;margin:2px 0 10px;color:var(--accent)}
+  .bundle-list{font-size:14px;color:var(--ink);margin:0 0 18px}
+  .bundle-note{font-size:12.5px;color:var(--sub);margin:12px 0 0;line-height:1.65}
 </style>
 </head>
 <body>
@@ -97,8 +127,9 @@
     <nav class="topnav">
       <a href="#builder">스킬 제작기</a>
       <a href="#free">무료 3종</a>
+      <a href="#locked">잠긴 9종</a>
       <a href="#pack">12종 구성</a>
-      <a href="https://wellbuddy.store/#ebooks" data-shop>구매</a>
+      <a href="https://wellbuddy.store/" data-shop>구매</a>
     </nav>
   </div>
 </header>
@@ -110,10 +141,10 @@
     <p class="lede">프롬프트는 복사해서 붙여넣는 글입니다. 스킬은 한 번 설치해 두면 클로드가 알아서 꺼내 쓰는 글입니다.
       주간보고·견적·독촉·마진·상세페이지·리뷰답글·회의록·블로그·증빙까지 12개를 파일로 만들어 두었습니다.</p>
     <div class="cta-row">
-      <a class="btn" href="https://wellbuddy.store/#ebooks" data-shop>12종 팩 보기 (19,000원)</a>
-      <a class="btn ghost" href="#free">무료 스킬 3종 먼저 받기</a>
+      <a class="btn" href="https://wellbuddy.store/" data-shop>얼리버드 합본 팩 19,900원 보기</a>
+      <a class="btn ghost" href="#free">무료 스킬 3종 결과부터 보기</a>
     </div>
-    <p class="meta">설치 가이드 PDF 11쪽 · 프롬프트 12종 · CLAUDE.md 템플릿 포함 · 개정판 무상 제공</p>
+    <p class="meta">정가 38,000원 → <strong>12/20까지 19,900원</strong> · 스킬 12종 + 프롬프트 12종 + 설치 가이드 11쪽 + 실전 키트 12쪽 + 구매 후 7일 내 1회 세팅 AS</p>
   </div>
 </div>
 
@@ -181,42 +212,243 @@
 
 <section id="free">
   <h2>무료로 먼저 써 보기 — 스킬 3종</h2>
-  <p>돈을 내기 전에 결과가 어떤지 보세요. 아래 세 개는 팩에 들어 있는 그대로입니다. 복사해서 바로 쓰셔도 됩니다.</p>
+  <p>돈을 내기 전에 결과가 어떤지 보세요. 아래 세 개는 팩에 들어 있는 그대로입니다. <strong>입력과 결과를 모두 복사해서</strong> 바로 쓰셔도 됩니다.</p>
+  <p class="note" style="margin-top:0">아래 입출력은 각 스킬 파일에 들어 있는 예시 그대로입니다. 실제 결과는 넣는 자료에 따라 달라집니다.</p>
 
   <div class="free-item">
     <div class="head">
       <div><span class="tag">무료</span> <strong>weekly-report</strong> — 주간 업무보고</div>
       <div class="btnrow">
-        <button class="btn ghost small-btn" data-copy="free/weekly-report.md">복사</button>
+        <button class="btn ghost small-btn" data-copy="free/weekly-report.md">스킬 파일 복사</button>
         <a class="btn ghost small-btn" href="free/weekly-report.md" download>파일 받기</a>
       </div>
     </div>
     <p style="margin:10px 0 0;font-size:14px;color:var(--sub)">한 일을 메모처럼 던지면 결론·숫자·막힌 것·다음 주로 나눠 씁니다. 첫 문장에 결론이 오게 만드는 규칙이 들어 있습니다.</p>
+    <div class="demo">
+      <div class="demo-col">
+        <div class="demo-head"><span>내가 던진 메모</span><button class="copyjs" type="button" data-copy-from="wr-in">복사</button></div>
+        <pre class="in" id="wr-in">월요일 거래처 미팅, 화요일 견적 3건 보냄, 수요일 재고 실사, 목요일 배송 지연 2건 처리, 금요일 신규 문의 7건 답변. 재고 실사에서 3개 품목 수량 안 맞았고 아직 확인 중. 다음 주는 견적 회신 확인이랑 재고 정리.</pre>
+      </div>
+      <div class="demo-col">
+        <div class="demo-head"><span>클로드가 뽑은 결과</span><button class="copyjs" type="button" data-copy-from="wr-out">복사</button></div>
+        <pre id="wr-out">제목: 영업팀 주간보고 (12/1~12/5)
+
+1. 이번 주 결론
+   신규 문의 7건을 모두 답했고 견적 3건을 발송했습니다. 다만 재고 실사에서 3개 품목 수량이 맞지 않아 확인이 남아 있습니다.
+
+2. 한 일
+   - 월요일 거래처 미팅에서 납기 조건을 조정했습니다. 다음 주부터 3일 납기로 적용합니다.
+   - 화요일 견적 3건을 발송했습니다. 회신 대기 중입니다.
+   - 목요일 배송 지연 2건은 고객에게 미리 안내한 뒤 처리했습니다.
+
+3. 숫자
+   - 신규 문의: 7건 (지난주 4건)
+   - 배송 지연: 2건 (지난주 0건)
+
+4. 막힌 것
+   - 재고 3개 품목 수량이 맞지 않습니다. 원인은 입고 기록 누락으로 보입니다.
+   - 다음 주 화요일까지 창고 재확인이 필요합니다.
+
+5. 다음 주
+   1) 견적 3건 회신 확인 — 수요일까지 회신이 없으면 전화
+   2) 재고 3개 품목 실물 재확인 — 화요일
+   3) 배송 지연 원인 정리 — 목요일
+
+6. 요청
+   재고 재확인에 창고 담당자 1명을 화요일 오전에 붙여 주시면 좋겠습니다.</pre>
+      </div>
+    </div>
   </div>
 
   <div class="free-item">
     <div class="head">
       <div><span class="tag">무료</span> <strong>review-reply</strong> — 리뷰 답글</div>
       <div class="btnrow">
-        <button class="btn ghost small-btn" data-copy="free/review-reply.md">복사</button>
+        <button class="btn ghost small-btn" data-copy="free/review-reply.md">스킬 파일 복사</button>
         <a class="btn ghost small-btn" href="free/review-reply.md" download>파일 받기</a>
       </div>
     </div>
     <p style="margin:10px 0 0;font-size:14px;color:var(--sub)">별점 1점 리뷰에 감정적으로 답하지 않도록, 사실 확인→조치→재발 방지 순서로 5문장 안에 정리합니다.</p>
+    <div class="demo">
+      <div class="demo-col">
+        <div class="demo-head"><span>내가 던진 리뷰와 상황</span><button class="copyjs" type="button" data-copy-from="rr-in">복사</button></div>
+        <pre class="in" id="rr-in">리뷰(별점 1): "사진이랑 색이 너무 달라요. 반품하고 싶은데 귀찮아서 그냥 둡니다."
+
+상황 메모
+- 촬영 조명 때문에 실물이 한 톤 어둡게 나옴
+- 이번 주 안에 상세 사진 다시 촬영해 교체 예정
+- 반품은 받은 날부터 7일 내 무료 회수 가능</pre>
+      </div>
+      <div class="demo-col">
+        <div class="demo-head"><span>클로드가 뽑은 결과</span><button class="copyjs" type="button" data-copy-from="rr-out">복사</button></div>
+        <pre id="rr-out">[답글]
+색이 사진과 달라 실망시키셨습니다. 죄송합니다. 해당 상품은 촬영 조명 때문에 실물이 한 톤 어둡게 나오는 것을 확인했고, 이번 주 안에 상세 사진을 다시 찍어 교체하겠습니다. 반품을 원하시면 받은 날부터 7일 안에 무료로 회수해 드립니다. 번거롭게 하지 않도록 회수 기사님이 직접 방문하는 방식으로 진행합니다.</pre>
+      </div>
+    </div>
   </div>
 
   <div class="free-item">
     <div class="head">
       <div><span class="tag">무료</span> <strong>humanize-kr</strong> — AI 티 걷어내기</div>
       <div class="btnrow">
-        <button class="btn ghost small-btn" data-copy="free/humanize-kr.md">복사</button>
+        <button class="btn ghost small-btn" data-copy="free/humanize-kr.md">스킬 파일 복사</button>
         <a class="btn ghost small-btn" href="free/humanize-kr.md" download>파일 받기</a>
       </div>
     </div>
     <p style="margin:10px 0 0;font-size:14px;color:var(--sub)">사실·숫자는 그대로 두고 상투어와 문장 리듬만 고칩니다. 탐지기 통과를 약속하지 않는, 대신 실제로 읽히는 글이 됩니다.</p>
+    <div class="demo">
+      <div class="demo-col">
+        <div class="demo-head"><span>AI가 쓴 원문</span><button class="copyjs" type="button" data-copy-from="hk-in">복사</button></div>
+        <pre class="in" id="hk-in">결론적으로, 이번 캠페인은 다양한 채널을 통해 효율적으로 진행되었으며, 이는 브랜드 인지도 향상에 중요한 역할을 했다고 할 수 있습니다. 앞으로도 지속적인 개선을 통해 고객 만족도를 높이기 위해 최선을 다하겠습니다.</pre>
+      </div>
+      <div class="demo-col">
+        <div class="demo-head"><span>클로드가 뽑은 결과</span><button class="copyjs" type="button" data-copy-from="hk-out">복사</button></div>
+        <pre id="hk-out">[진단]
+| 원문 | 왜 | 제안 |
+| 결론적으로 | 근거 없는 정리 | 삭제 |
+| 다양한 채널을 통해 효율적으로 | 무엇이 몇 개였는지 없음 | 채널 수와 결과를 쓴다 |
+| 중요한 역할을 했다고 할 수 있습니다 | 판단 회피 | 결과 숫자로 |
+| 최선을 다하겠습니다 | 어디에나 붙는 다짐 | 삭제하거나 다음 할 일로 |
+
+[고친 글]
+이번 캠페인은 인스타그램과 블로그 두 채널에서 진행했습니다. 링크 클릭은 1,240건이었고, 그중 87건이 상담으로 이어졌습니다. 다음 달에는 블로그 글을 주 2회로 늘려 같은 기간 결과를 비교하겠습니다.
+
+[바뀐 것]
+상투 표현 4개 삭제, 문장 4개 → 3개, 숫자는 원문에 없어 사용자 확인 필요</pre>
+      </div>
+    </div>
   </div>
 
   <p class="note">복사 버튼은 파일 내용을 클립보드에 담습니다. 클립보드 권한이 막힌 브라우저에서는 [파일 받기]를 쓰세요.</p>
+</section>
+
+<section id="locked">
+  <h2>나머지 9종은 이런 결과가 나옵니다</h2>
+  <p>무료 3종을 써 보고 “이거 내 업무다” 싶으시면, 나머지도 같은 방식으로 결과가 나옵니다. 아래는 실제 출력의 앞부분만 흐리게 가려 두었습니다. 카드를 누르면 합본 팩으로 이동합니다.</p>
+  <div class="locked-grid">
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>quote-maker</b><span>견적·작업 범위서</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[견적서] 상세페이지 리뉴얼 — 2026-12-08 / 유효기간 14일
+
+1. 요청 정리
+   기존 상세페이지 3종을 모바일 기준으로 다시 쓰고,
+   촬영본 12장으로 교체.
+
+2. 작업 범위
+   | 구분 | 내용 | 완료 기준 |
+   | 1 | 카피 재작성 | 3종 납품 |</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>dunning</b><span>미수금 독촉 3단계</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[2단계 · 결제일 +7일]
+안녕하세요, (주)한결유통 담당자님.
+11/20 납품분 450,000원이 11/30 결제 예정이었는데
+아직 확인되지 않아 연락드립니다.
+
+[분할 요청이 왔을 때 답]
+수락 조건 3줄 + 거절 조건 1줄</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>price-margin</b><span>가격·마진 점검</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[계산]
+| 항목 | 금액 | 비고 |
+| 판매가 | 29,900원 | 부가세 포함 |
+| 부가세 | 2,718원 | ÷11 |
+| 채널 수수료 | 3,229원 | 10.8% |
+| 순이익 | 7,953원 | 마진 29.3% |</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>product-page</b><span>상품 상세페이지 카피</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[제목안 3개]
+1. 인조가죽 지갑 200개 도매 — 1개 4,500원부터
+2. 납기 2주, 100개부터 단가 조정됩니다
+3. 직접 만드는 셀러를 위한 지갑 도매 안내
+
+[본문]
+1. 어떤 분께 필요한가
+   200개 이상을 직접 만들어 파는 1인 셀러...</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>inquiry-reply</b><span>문의 분류·답변 초안</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[분류] 배송 / 긴급도 상 / 물류
+
+[답변 초안]
+주문하신 상품이 아직 도착하지 않아 답답하셨겠습니다.
+운송장 기준으로 오늘 오전까지 집하 상태이고,
+이번 주 안에는 도착 예정입니다.
+
+[내부 처리 메모]
+확인할 것 / 처리 기한 / 후속 연락 시점</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>meeting-tasks</b><span>회의록 → 할 일</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>## 1. 결정된 것
+- 견적 단가 4,500원 유지 / 원자재 인상분은 1월 재검토
+- 배송은 2주 납기로 통일
+
+## 2. 결정되지 않은 것
+- 포장 박스 규격 / 12/11까지 확정
+
+## 3. 할 일
+| # | 할 일 | 담당 | 기한 | 완료 기준 |</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>blog-draft</b><span>블로그 초안</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>[제목안]
+1. 클로드 코드 설치 오류 7가지 — 비개발자가 실제로 겪은 순서
+2. "command not found"에서 멈춘 3일을 30분으로 줄인 방법
+
+[확인이 필요한 사실]
+- Node.js 최소 버전 (공식 문서 확인 필요)
+- ...</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>content-calendar</b><span>콘텐츠 캘린더</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre># 12월 콘텐츠 캘린더 — 블로그 / 주 2회
+
+## 재료 10개
+| # | 재료 | 출처 | 쓸 곳 |
+| 1 | 지갑 200개 제작기 | 내 작업 기록 | 블로그·스레드 |
+| 2 | 재봉기 첫 세팅 실패담 | 내 경험 | 블로그 |
+
+## 주별 표
+| 주 | 월 | 수 | 금 | 비고 |</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+    <a class="locked-card" href="https://wellbuddy.store/" data-shop>
+      <div class="locked-top"><b>tax-ready</b><span>증빙·정산 정리표</span><span class="lk">잠금</span></div>
+      <div class="blur"><pre>## 3. 증빙 빠진 것
+| 날짜 | 거래처 | 금액 | 필요한 조치 | 기한 |
+| 11/20 | (주)한결유통 | 450,000 | 세금계산서 발행 요청 | 12/10 |
+
+## 4. 확인이 필요한 것
+- (세무사에게 넘길 질문 목록)
+
+## 5. 다음 달 할 일</pre></div>
+      <div class="locked-cta">전체 결과 + 스킬 파일 받기 →</div>
+    </a>
+  </div>
+
+  <div class="bundle-box" id="bundle">
+    <span class="bundle-tag">12/20 마감 얼리버드 · 정가 38,000원</span>
+    <h3>클로드 스킬 12종 + AI 업무자동화 실전 키트 합본 팩</h3>
+    <p class="bundle-price">19,900원 <s>38,000원</s></p>
+    <ul class="bundle-list">
+      <li>클로드 스킬 <b>12종</b> — SKILL.md 12개 + 설치 가이드 PDF 11쪽</li>
+      <li>설치 없이 쓰는 <b>프롬프트 12종</b> + CLAUDE.md 템플릿</li>
+      <li>AI 업무자동화 실전 키트 PDF <b>12쪽</b> — 마진 공식·독촉 문구 8종·7일 실행 플랜</li>
+      <li>구매 후 7일 내 <b>1회 비대면 세팅 AS</b> (카톡/메일 캡처 1회)</li>
+    </ul>
+    <a class="btn" href="https://wellbuddy.store/" data-shop>19,900원에 받기 — wellbuddy.store</a>
+    <p class="bundle-note">상점 첫 화면 맨 위의 <b>[12/20 마감 얼리버드]</b> 상품입니다. 결제 후 [구매 내역]에서 바로 내려받습니다. 파일을 내려받기 전에는 환불됩니다.</p>
+  </div>
 </section>
 
 <section id="pack">
@@ -258,15 +490,18 @@
 
 <section>
   <h2>가격과 구성</h2>
-  <div class="card" style="padding:22px">
-    <div class="price">19,000원</div>
-    <p class="meta" style="margin-bottom:14px">스킬 12종 + 프롬프트 12종 + CLAUDE.md 템플릿 + 설치 가이드 PDF 11쪽 · 개정판 무상</p>
+  <div class="card" style="padding:22px;border-color:var(--accent);box-shadow:0 8px 24px rgba(31,90,70,.08)">
+    <div class="price">19,900원 <span class="strike">38,000원</span></div>
+    <p class="meta" style="margin-bottom:14px"><strong>12/20까지 얼리버드</strong> · 스킬 12종 + 프롬프트 12종 + CLAUDE.md 템플릿 + 설치 가이드 PDF 11쪽 + 실전 키트 PDF 12쪽 · 개정판 무상</p>
     <ul style="margin-bottom:16px">
-      <li>결제 후 이메일과 구매 내역에서 바로 내려받기</li>
-      <li>한글 폰트가 들어간 PDF라 어느 기기에서든 같게 보입니다</li>
-      <li>본인 사용 기준. 팀 내부 공유 가능, 재판매·재배포 불가</li>
+      <li>클로드 스킬 12종 (SKILL.md 12개) + 설치 가이드 PDF 11쪽</li>
+      <li>설치 없이 쓰는 프롬프트 12종 + CLAUDE.md 템플릿</li>
+      <li>AI 업무자동화 실전 키트 PDF 12쪽 — 마진 공식·독촉 문구 8종·7일 실행 플랜</li>
+      <li><strong>구매 후 7일 내 1회 비대면 세팅 AS</strong> (카톡/메일 캡처 1회)</li>
+      <li>결제 후 이메일과 [구매 내역]에서 바로 내려받기 · 본인 사용 기준, 팀 내부 공유 가능, 재판매·재배포 불가</li>
     </ul>
-    <a class="btn" href="https://wellbuddy.store/#ebooks" data-shop>wellbuddy.store에서 구매하기</a>
+    <a class="btn" href="https://wellbuddy.store/" data-shop>얼리버드 합본 팩 19,900원에 받기</a>
+    <p class="note" style="margin:14px 0 0">상점 첫 화면 맨 위의 <strong>[12/20 마감 얼리버드]</strong> 상품입니다. 스킬 12종 단품만 필요하시면 상점의 <strong>클로드 스킬 12종</strong>(19,000원)을 따로 구매하실 수 있습니다.</p>
   </div>
   <div class="warnbox">
     <strong>솔직하게 말씀드립니다.</strong> 스킬은 지시문입니다. 계산기처럼 정확한 값을 보장하지 않으므로, 숫자가 나오는 결과는 한 번 더 검산하세요.
@@ -336,6 +571,14 @@
       fetch(url).then(function(r){ return r.text(); }).then(function(t){
         copyText(t, '스킬 파일을 복사했습니다');
       }).catch(function(){ toast('파일을 불러오지 못했습니다. [파일 받기]를 눌러 주세요.'); });
+    });
+  });
+
+  /* 데모 입출력 복사 */
+  document.querySelectorAll('[data-copy-from]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy-from'));
+      if (el) copyText(el.textContent, '복사했습니다 — 붙여넣기 하세요');
     });
   });
 
